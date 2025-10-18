@@ -1,3 +1,2 @@
 # menu japones
 
-## descripcion
