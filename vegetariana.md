@@ -1,5 +1,3 @@
 # menu vegetariano 
 
-## deescripcion
-
-este es un aopcion de alimentos para algunas...
+## este alimento es para 
